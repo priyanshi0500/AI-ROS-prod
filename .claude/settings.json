@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node verify2.js)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
